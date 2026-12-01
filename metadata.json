@@ -1,0 +1,6 @@
+{
+  "name": "Lizard Life 3D",
+  "description": "3D HTML5 lizard survival simulation game powered by Three.js featuring species selection, foraging, thermoregulation, and predator evasion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
